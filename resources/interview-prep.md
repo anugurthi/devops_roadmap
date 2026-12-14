@@ -15,6 +15,7 @@ A comprehensive guide to common DevOps interview questions and answers.
 - [Monitoring & Logging](#monitoring--logging)
 - [Security](#security)
 - [Modern DevOps Trends](#modern-devops-trends)
+- [AI Agents](#ai-agents)
 - [Behavioral Questions](#behavioral-questions)
 - [System Design](#system-design)
 
@@ -662,9 +663,25 @@ terraform {
 
 ---
 
+## AI Agents
+
+### Q41: What is an AI agent, and why does DevOps care?
+**Answer**: An application where a model decides which tools to call, in a loop, to finish a task. It has to be deployed, scaled, monitored and secured like any service, plus its behaviour is not fully predictable.
+
+### Q42: How do you deploy and scale an agent?
+**Answer**: Containerize it, ship it through CI/CD with evaluations as a gate, and version prompts and model choice with the code. Plan for long-running requests, stored conversation state, model rate limits and token cost.
+
+### Q43: How do you observe an agent?
+**Answer**: Trace each model and tool call. Track latency, errors, tokens, cost per task and answer quality. A request can return HTTP 200 and still give a wrong answer, so evaluate the output too.
+
+### Q44: How do you govern an agent?
+**Answer**: Give it its own identity with least privilege, treat its inputs as untrusted (prompt injection), require human approval for destructive actions, set budgets and keep audit logs.
+
+---
+
 ## Behavioral Questions
 
-### Q37: Describe a time when a deployment went wrong. How did you handle it?
+### Q45: Describe a time when a deployment went wrong. How did you handle it?
 **Template Answer**:
 1. **Situation**: Describe the incident
 2. **Task**: Your responsibility
@@ -678,7 +695,7 @@ terraform {
 - Implemented better pre-deployment checks
 - Added automated smoke tests
 
-### Q38: How do you stay updated with DevOps trends?
+### Q46: How do you stay updated with DevOps trends?
 **Answer**:
 - Follow DevOps blogs and newsletters
 - Participate in communities (Reddit, Discord)
@@ -691,7 +708,7 @@ terraform {
 
 ## System Design
 
-### Q39: Design a CI/CD pipeline for a microservices application
+### Q47: Design a CI/CD pipeline for a microservices application
 **Answer**:
 
 **Components**:
@@ -711,7 +728,7 @@ Security Scan → Build Image → Push to Registry →
 Deploy to Staging → E2E Tests → Deploy to Prod (Canary) → Monitor
 ```
 
-### Q40: How would you design a highly available web application?
+### Q48: How would you design a highly available web application?
 **Answer**:
 
 **Architecture**:
@@ -760,7 +777,7 @@ Deploy to Staging → E2E Tests → Deploy to Prod (Canary) → Monitor
 ## Additional Resources
 
 - [DevOps Interview Questions - GitHub](https://github.com/bregman-arie/devops-exercises)
-- [Kubernetes Interview Questions](https://github.com/iam-veeramalla/kubernetes-interview-questions)
+- [DevOps & Cloud Interview Guide](https://github.com/iam-veeramalla/devops-cloud-interview-guide)
 - [System Design Primer](https://github.com/donnemartin/system-design-primer)
 
 ---

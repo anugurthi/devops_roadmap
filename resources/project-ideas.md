@@ -221,6 +221,35 @@ Hands-on projects to build your DevOps portfolio and gain practical experience.
 
 ---
 
+## 🤖 AI Agent Projects
+
+### 14. Read-Only Kubernetes Troubleshooting Agent
+**Skills**: Python, Kubernetes, MCP, RBAC
+**Description**: Build an agent that explains why a pod is failing.
+**Steps**:
+1. Give it tools to read pods, events and logs
+2. Restrict it with a read-only service account
+3. Containerize it and deploy it through CI/CD
+4. Test it against pods you break on purpose
+
+**Learning Outcomes**: Building agents, least privilege, evaluation
+
+---
+
+### 15. Observed and Governed Agent in Production
+**Skills**: Cloud agent platform, Terraform, OpenTelemetry
+**Description**: Take the agent above and run it the way you would run a real service.
+**Steps**:
+1. Provision the infrastructure with Terraform
+2. Trace every model and tool call
+3. Alert on errors, latency and token cost
+4. Add a budget limit and a human approval step for any write action
+5. Run evaluations in the pipeline and block bad releases
+
+**Learning Outcomes**: Deploying, scaling, observing and governing agents
+
+---
+
 ## 📝 Project Documentation Tips
 
 For each project, document:

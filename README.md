@@ -1,6 +1,8 @@
-# DevOps Learning Roadmap 2026
+# DevOps Learning Roadmap 2027
 
-A simplified, step-by-step guide to becoming a DevOps Engineer with curated learning resources.
+**Created and maintained by [Kiran Anugurthi](https://github.com/anugurthi)**
+
+A step-by-step guide to becoming a DevOps Engineer with curated learning resources.
 
 **[follow](https://github.com/anugurthi) and Click ⭐ if you like the project. Pull Requests are highly appreciated.**
 
@@ -9,32 +11,24 @@ A simplified, step-by-step guide to becoming a DevOps Engineer with curated lear
 ## 📋 Table of Contents
 
 1. [Introduction](#introduction)
-2. [Learning Path](#learning-path)
-   - [1. Git Version Control](#1-git-version-control)
-   - [2. Programming Language](#2-programming-language)
-   - [3. Linux & Scripting](#3-linux--scripting)
-   - [4. Networking & Security](#4-networking--security)
-   - [5. Server Management](#5-server-management)
-   - [6. Containers](#6-containers)
-   - [7. Container Orchestration](#7-container-orchestration)
-   - [8. Infrastructure as Code](#8-infrastructure-as-code)
-   - [9. CI/CD](#9-cicd)
-   - [10. Monitoring & Observability](#10-monitoring--observability)
-   - [11. Cloud Providers](#11-cloud-providers)
-   - [12. Software Engineering Practices](#12-software-engineering-practices)
-   - [13. AI & DevOps](#13-ai--devops)
-   - [14. Platform Engineering](#14-platform-engineering)
-   - [15. DevSecOps](#15-devsecops)
-3. [DevOps Tools Overview](#devops-tools-overview)
-4. [Recommended Books](#recommended-books)
-5. [Contributing](#contributing)
-6. [License](#license)
+2. [What's New in 2027](#whats-new-in-2027)
+3. [The Roadmap](#the-roadmap)
+4. [Phase 1: Foundations](#phase-1-foundations) - Linux, Networking, Git, Programming
+5. [Phase 2: Containers](#phase-2-containers) - Docker, Kubernetes
+6. [Phase 3: Cloud & Delivery](#phase-3-cloud--delivery) - Cloud, Terraform, CI/CD
+7. [Phase 4: Operate & Secure](#phase-4-operate--secure) - Observability, DevSecOps
+8. [Phase 5: AI Agents](#phase-5-ai-agents) - Build, Deploy, Observe, Govern
+9. [Beyond the Core](#beyond-the-core)
+10. [DevOps Tools Overview](#devops-tools-overview)
+11. [Recommended Books](#recommended-books)
+12. [Practice & Interview Resources](#practice--interview-resources)
+13. [Contributing](#contributing)
+14. [License](#license)
+15. [Author](#author)
 
 ---
 
 ## Introduction
-
-![DevOps Roadmap](devops_roadmap.png)
 
 DevOps combines software development (Dev) and IT operations (Ops) to shorten the development lifecycle and deliver high-quality software continuously. This roadmap provides a structured learning path with free and premium resources.
 
@@ -48,63 +42,25 @@ DevOps is a culture and set of practices that brings together software developme
 
 ---
 
-## Learning Path
+## What's New in 2027
 
-### 1. Git Version Control
-
-**What You'll Learn:**
-- Git fundamentals (clone, commit, push, pull)
-- Branching and merging strategies
-- Collaboration with pull requests
-- GitHub/GitLab workflows
-
-**Free Resources:**
-- [Pro Git Book](https://git-scm.com/book/en/v2) - Comprehensive guide
-- [Learn Git Branching](https://learngitbranching.js.org/) - Interactive tutorial
-- [Atlassian Git Tutorials](https://www.atlassian.com/git) - Practical guides
-- [Git Command Explorer](https://gitexplorer.com/) - Find the right commands
-
-**Video Tutorials:**
-- [Git & GitHub Tutorial - freeCodeCamp](https://www.youtube.com/watch?v=S7XpTAnSDL4)
-- [Advanced Git Tutorial](https://www.youtube.com/watch?v=qsTthZi23VE)
-
-**Key Concepts:**
-- Repositories and commits
-- Branches and merges
-- Remote repositories
-- Conflict resolution
-- Pull requests and code reviews
+| Change | What it means for you |
+|---|---|
+| 🆕 **AI agents are part of the job** | Learn to build, deploy, scale, observe and govern them, about 10-15 days of extra learning ([Phase 5](#phase-5-ai-agents)) |
+| ⬇️ **Ansible is now optional** | Learn Terraform first |
+| 🔁 **Fundamentals come first** | Linux and networking now open the roadmap |
 
 ---
 
-### 2. Programming Language
+## The Roadmap
 
-**What You'll Learn:**
-- Basic programming syntax
-- Data structures and algorithms
-- Automation scripting
-- API interaction
-
-**Choose One Primary Language:**
-
-#### 🐍 Python (Recommended for Beginners)
-- **Why Python?** Easy to learn, great for automation, widely used in DevOps
-- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) - Free book
-- [Python Crash Course](https://ehmatthes.github.io/pcc/) - Free resource
-
-#### 🐹 Go (Golang)
-- **Why Go?** Fast, efficient, used by many DevOps tools (Docker, Kubernetes)
-- [Go by Example](https://gobyexample.com/) - Hands-on introduction
-- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests) - TDD approach
-
-#### 📜 JavaScript
-- **Why JavaScript?** Useful for web automation and Node.js tools
-- [The Modern JavaScript Tutorial](https://javascript.info/) - Comprehensive guide
-- [Eloquent JavaScript](https://eloquentjavascript.net/) - Free book
+![DevOps Roadmap 2027](devops_roadmap.png)
 
 ---
 
-### 3. Linux & Scripting
+## Phase 1: Foundations
+
+### 1. Linux & Scripting
 
 **What You'll Learn:**
 - Linux fundamentals and CLI
@@ -136,9 +92,11 @@ ssh, scp, wget, curl, netstat
 grep, sed, awk, cut
 ```
 
+✅ **Move on when you can:** write a shell script that checks a server's disk, memory and services, and run it on a schedule.
+
 ---
 
-### 4. Networking & Security
+### 2. Networking & Security
 
 **What You'll Learn:**
 - OSI model and TCP/IP
@@ -160,16 +118,7 @@ grep, sed, awk, cut
 - Reverse proxies
 - VPNs and security groups
 
----
-
-### 5. Server Management
-
-**What You'll Learn:**
-- Web server configuration (Nginx, Apache)
-- Reverse proxy setup
-- Load balancing
-- Caching strategies
-- Server security hardening
+#### Web Servers & Load Balancing
 
 **Free Resources:**
 - [The NGINX Handbook](https://www.freecodecamp.org/news/the-nginx-handbook/)
@@ -184,9 +133,71 @@ grep, sed, awk, cut
 - Configure firewalls
 - Monitor server performance
 
+✅ **Move on when you can:** explain what happens between typing a URL and seeing the page, and serve a site over HTTPS behind Nginx.
+
 ---
 
-### 6. Containers
+### 3. Git Version Control
+
+**What You'll Learn:**
+- Git fundamentals (clone, commit, push, pull)
+- Branching and merging strategies
+- Collaboration with pull requests
+- GitHub/GitLab workflows
+
+**Free Resources:**
+- [Pro Git Book](https://git-scm.com/book/en/v2) - Comprehensive guide
+- [Learn Git Branching](https://learngitbranching.js.org/) - Interactive tutorial
+- [Atlassian Git Tutorials](https://www.atlassian.com/git) - Practical guides
+- [Git Command Explorer](https://gitexplorer.com/) - Find the right commands
+
+**Video Tutorials:**
+- [Git & GitHub Tutorial - freeCodeCamp](https://www.youtube.com/watch?v=S7XpTAnSDL4)
+- [Advanced Git Tutorial](https://www.youtube.com/watch?v=qsTthZi23VE)
+
+**Key Concepts:**
+- Repositories and commits
+- Branches and merges
+- Remote repositories
+- Conflict resolution
+- Pull requests and code reviews
+
+✅ **Move on when you can:** work on a branch, open a pull request and resolve a merge conflict.
+
+---
+
+### 4. Programming Language
+
+**What You'll Learn:**
+- Basic programming syntax
+- Data structures and algorithms
+- Automation scripting
+- API interaction
+
+**Choose One Primary Language:**
+
+#### 🐍 Python (Recommended for Beginners)
+- **Why Python?** Easy to learn, great for automation, widely used in DevOps
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) - Free book
+- [Python Crash Course](https://ehmatthes.github.io/pcc/) - Free resource
+
+#### 🐹 Go (Golang)
+- **Why Go?** Fast, efficient, used by many DevOps tools (Docker, Kubernetes)
+- [Go by Example](https://gobyexample.com/) - Hands-on introduction
+- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests) - TDD approach
+
+#### 📜 JavaScript
+- **Why JavaScript?** Useful for web automation and Node.js tools
+- [The Modern JavaScript Tutorial](https://javascript.info/) - Comprehensive guide
+- [Eloquent JavaScript](https://eloquentjavascript.net/) - Free book
+
+✅ **Move on when you can:** write a script that calls an API, handles errors and saves the result.
+
+---
+
+## Phase 2: Containers
+
+### 5. Containers
 
 **What You'll Learn:**
 - Container fundamentals
@@ -211,9 +222,11 @@ grep, sed, awk, cut
 - Docker Compose YAML
 - Container security basics
 
+✅ **Move on when you can:** containerize an app with a small, non-root image and run it with Docker Compose.
+
 ---
 
-### 7. Container Orchestration
+### 6. Container Orchestration
 
 **What You'll Learn:**
 - Kubernetes architecture
@@ -239,32 +252,66 @@ grep, sed, awk, cut
 - **ConfigMaps/Secrets**: Configuration management
 - **Persistent Volumes**: Storage management
 
+✅ **Move on when you can:** deploy that app to Kubernetes, expose it, and debug a failing pod.
+
+---
+
+## Phase 3: Cloud & Delivery
+
+### 7. Cloud Providers
+
+**What You'll Learn:**
+- Cloud fundamentals
+- Compute, storage, networking services
+- Identity and access management
+- Governance (accounts, policies, guardrails)
+- Cost optimization
+- Cloud architecture patterns
+
+**Choose One to Start:**
+
+#### ☁️ Amazon Web Services (AWS)
+- [AWS Certified Cloud Practitioner Course](https://www.youtube.com/watch?v=SOTamWNgDKc)
+- [AWS Free Tier](https://aws.amazon.com/free/)
+- [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
+
+#### 🔷 Microsoft Azure
+- [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/certifications/exams/az-900)
+- [Azure Fundamentals Course - freeCodeCamp](https://www.youtube.com/watch?v=NKEFWyqJ5XA)
+
+#### 🌐 Google Cloud Platform (GCP)
+- [Google Cloud Associate Engineer Course](https://www.youtube.com/watch?v=jpno8FSqpc8)
+- [Google Cloud Free Tier](https://cloud.google.com/free)
+
+**Core Services to Learn:**
+- **Compute**: Virtual machines, containers, serverless
+- **Storage**: Object storage, databases, file systems
+- **Networking**: VPCs, load balancers, CDN
+- **Security**: IAM, encryption, compliance
+- **Governance**: Organizations, policies, tagging, audit logs
+- **Monitoring**: CloudWatch, Azure Monitor, Cloud Monitoring
+- **FinOps**: Cloud cost management and optimization
+
+✅ **Move on when you can:** run an app in a private network with least-privilege IAM and a budget alert.
+
 ---
 
 ### 8. Infrastructure as Code
 
 **What You'll Learn:**
 - Infrastructure provisioning
-- Configuration management
 - IaC best practices
 - State management
 - Module creation
 
-**Popular Tools:**
+**Core Tool:**
 
 #### 🏗️ Terraform (Most Popular)
-- [Official Terraform Tutorials](https://learn.hashicorp.com/terraform)
+- [Official Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)
 - [Terraform Course - freeCodeCamp](https://www.youtube.com/watch?v=SLB_c_ayRMo)
 - [HashiCorp Certified Terraform Associate](https://www.youtube.com/watch?v=SPcwo0Gq9T8)
 
-#### 📋 Ansible
-- [Getting Started with Ansible](https://docs.ansible.com/ansible/latest/getting_started/)
-- [Ansible for Beginners - KodeKloud](https://www.youtube.com/watch?v=9Ua2b06oAr4)
-- [Red Hat Ansible Learning](https://www.ansible.com/resources/get-started)
-
-#### 🔧 Other Tools
-- **Puppet**: [Puppet Docs](https://puppet.com/docs/puppet/latest/puppet_overview.html)
-- **Chef**: [Learn Chef](https://learn.chef.io/)
+> **Ansible is optional in 2027.** Terraform now covers much of the infrastructure work it used to do. See [Optional Skills](#optional-skills).
 
 **Key Concepts:**
 - Declarative vs imperative
@@ -273,9 +320,11 @@ grep, sed, awk, cut
 - Version control for infrastructure
 - Testing IaC
 
+✅ **Move on when you can:** create and destroy that whole environment with Terraform, using remote state.
+
 ---
 
-### 9. CI/CD
+### 9. CI/CD & GitOps
 
 **What You'll Learn:**
 - CI/CD principles
@@ -306,13 +355,17 @@ grep, sed, awk, cut
 4. **Deploy**: Deploy to environments
 5. **Monitor**: Track deployment health
 
-### GitOps (Modern CD)
+#### GitOps (Modern CD)
 **What is GitOps?**
 Using Git as the single source of truth for declarative infrastructure and applications.
 - **Tools**: ArgoCD, Flux
 - **Concept**: Changes in Git trigger automatic updates in the cluster.
 
+✅ **Move on when you can:** ship a commit to Kubernetes automatically, with tests, and roll it back.
+
 ---
+
+## Phase 4: Operate & Secure
 
 ### 10. Monitoring & Observability
 
@@ -342,43 +395,91 @@ Using Git as the single source of truth for declarative infrastructure and appli
 2. **Logs**: Event records and application logs
 3. **Traces**: Request flow through distributed systems
 
+✅ **Move on when you can:** build a dashboard and an alert that tell you the app is broken before a user does.
+
 ---
 
-### 11. Cloud Providers
+### 11. DevSecOps
 
 **What You'll Learn:**
-- Cloud fundamentals
-- Compute, storage, networking services
-- Identity and access management
-- Cost optimization
-- Cloud architecture patterns
+- Security in CI/CD pipelines
+- Static/Dynamic application security testing
+- Container security scanning
+- Secrets management
+- Compliance and policies
 
-**Choose One to Start:**
+**Free Resources:**
+- [OWASP DevSecOps Guideline](https://owasp.org/www-project-devsecops-guideline/)
+- [SLSA Framework](https://slsa.dev/) - Supply chain security
+- [HashiCorp Vault Documentation](https://developer.hashicorp.com/vault/docs)
+- [Trivy Documentation](https://trivy.dev/) - Container scanning
+- [Falco Runtime Security](https://falco.org/docs/)
 
-#### ☁️ Amazon Web Services (AWS)
-- [AWS Certified Cloud Practitioner Course](https://www.youtube.com/watch?v=SOTamWNgDKc)
-- [AWS Free Tier](https://aws.amazon.com/free/)
-- [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
+**Security Tools:**
+- **SAST**: SonarQube, Snyk
+- **DAST**: OWASP ZAP, Burp Suite
+- **Container Scanning**: Trivy, Clair
+- **Secrets Management**: HashiCorp Vault, AWS Secrets Manager
+- **Policy as Code**: Open Policy Agent (OPA)
 
-#### 🔷 Microsoft Azure
-- [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/certifications/exams/az-900)
-- [Azure Fundamentals Course - freeCodeCamp](https://www.youtube.com/watch?v=NKEFWyqJ5XA)
-
-#### 🌐 Google Cloud Platform (GCP)
-- [Google Cloud Associate Engineer Course](https://www.youtube.com/watch?v=jpno8FSqpc8)
-- [Google Cloud Free Tier](https://cloud.google.com/free)
-
-**Core Services to Learn:**
-- **Compute**: Virtual machines, containers, serverless
-- **Storage**: Object storage, databases, file systems
-- **Networking**: VPCs, load balancers, CDN
-- **Security**: IAM, encryption, compliance
-- **Monitoring**: CloudWatch, Azure Monitor, Cloud Monitoring
-- **FinOps**: Cloud cost management and optimization
+✅ **Move on when you can:** fail a pipeline on a leaked secret or a vulnerable image.
 
 ---
 
-### 12. Software Engineering Practices
+## Phase 5: AI Agents
+
+### 12. Running AI Agents
+
+> **New for 2027.** Developers still ship software the usual way, and they now ship AI agents too. DevOps engineers are expected to run them. This is not a new job title: it is an addition to your role. Do it after steps 1–11, because agents run on the same containers, cloud, pipelines and monitoring.
+
+**Start here:**
+- [AI Agent Zero to Hero - free playlist](https://www.youtube.com/playlist?list=PLFVIGsn9TljA)
+- [Code for the course](https://github.com/iam-veeramalla/ai-agents-zero-to-hero)
+
+#### 🧱 Build
+Understand what you are operating: a model, instructions, tools and memory running in a loop.
+- [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) - Standard way to connect agents to tools and data
+- [Tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) - How models call your code
+- Pick one framework: [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview), [CrewAI](https://docs.crewai.com/), [Strands Agents](https://strandsagents.com/) or [Agent Development Kit](https://adk.dev/)
+
+#### 🚀 Deploy & Scale
+Package agents, ship them through CI/CD, and handle long-running requests, state, rate limits and model cost.
+- Use the platform on the cloud you picked in step 7: [Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html), [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) or [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview)
+- On Kubernetes: [kagent](https://kagent.dev/)
+
+#### 🔭 Observe
+Trace every model and tool call. Track latency, errors, token cost and answer quality.
+- [OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai)
+- [Langfuse](https://langfuse.com/docs) - Tracing and evaluation
+- [Promptfoo](https://www.promptfoo.dev/docs/intro/) - Run evaluations in your pipeline
+
+#### 🛡️ Govern
+Control what each agent can access and do, keep an audit trail, and require human approval for risky actions.
+- [OWASP GenAI Security Project](https://genai.owasp.org/) - Risks such as prompt injection
+- [LiteLLM](https://docs.litellm.ai/) - Model gateway with budgets and rate limits
+- Apply what you know: least-privilege IAM, secrets management and policy as code
+
+✅ **Move on when you can:** deploy an agent that has limited permissions, traces you can read, a cost limit and an approval step.
+
+---
+
+## Beyond the Core
+
+### Platform Engineering
+
+**What You'll Learn:**
+- Internal Developer Platforms (IDP)
+- Self-service infrastructure
+- Reducing cognitive load for developers
+
+**Popular Tools:**
+- **Backstage**: Open platform for building developer portals
+- **Port**: Internal developer portal
+- **Humanitec**: Platform orchestrator
+
+---
+
+### Ways of Working
 
 **What You'll Learn:**
 - Agile methodology
@@ -407,57 +508,28 @@ Using Git as the single source of truth for declarative infrastructure and appli
 
 ---
 
-### 13. AI & DevOps
+### Optional Skills
 
-**What You'll Learn:**
-- Generative AI for coding (Copilot, Cursor)
-- AIOps (Automated remediation)
-- LLM Ops (Deploying and managing models)
-- Prompt Engineering for DevOps
+Learn these when a job or project needs them.
 
-**Tools & Concepts:**
-- **Coding Assistants**: GitHub Copilot, Cursor, Codeium
+#### 📋 Ansible and configuration management
+Useful for teams that manage fleets of virtual machines.
+- [Getting Started with Ansible](https://docs.ansible.com/ansible/latest/getting_started/)
+- [Ansible for Beginners - KodeKloud](https://www.youtube.com/watch?v=9Ua2b06oAr4)
+- [Red Hat Ansible Learning](https://www.ansible.com/resources/get-started)
+- **Puppet**: [Puppet Docs](https://puppet.com/docs/puppet/latest/puppet_overview.html)
+- **Chef**: [Learn Chef](https://learn.chef.io/)
+
+#### 🤖 AI-assisted DevOps
+Use AI to do your own work faster.
+- **Coding assistants**: Claude Code, GitHub Copilot, Cursor
 - **AIOps**: Dynatrace Davis, Datadog Watchdog
-- **LLM Deployment**: Ollama, vLLM, Hugging Face
+- [AI Assisted DevOps playlist](https://www.youtube.com/playlist?list=PLdpzxOOAlwvJ_qWyuqhbHteY84O1qr72a)
 
----
-
-### 14. Platform Engineering
-
-**What You'll Learn:**
-- Internal Developer Platforms (IDP)
-- Self-service infrastructure
-- Reducing cognitive load for developers
-
-**Popular Tools:**
-- **Backstage**: Open platform for building developer portals
-- **Port**: Internal developer portal
-- **Humanitec**: Platform orchestrator
-
----
-
-### 15. DevSecOps
-
-**What You'll Learn:**
-- Security in CI/CD pipelines
-- Static/Dynamic application security testing
-- Container security scanning
-- Secrets management
-- Compliance and policies
-
-**Free Resources:**
-- [OWASP DevSecOps Guideline](https://owasp.org/www-project-devsecops-guideline/)
-- [SLSA Framework](https://slsa.dev/) - Supply chain security
-- [HashiCorp Vault Documentation](https://developer.hashicorp.com/vault/docs)
-- [Trivy Documentation](https://trivy.dev/) - Container scanning
-- [Falco Runtime Security](https://falco.org/docs/)
-
-**Security Tools:**
-- **SAST**: SonarQube, Snyk
-- **DAST**: OWASP ZAP, Burp Suite
-- **Container Scanning**: Trivy, Clair
-- **Secrets Management**: HashiCorp Vault, AWS Secrets Manager
-- **Policy as Code**: Open Policy Agent (OPA)
+#### 🧠 Model serving and MLOps
+For teams that host their own models.
+- **Serving**: Ollama, vLLM, Hugging Face
+- [MLOps playlist](https://www.youtube.com/playlist?list=PLdpzxOOAlwvJe__hVS-kN9ltxmny8gIo1)
 
 ---
 
@@ -488,6 +560,9 @@ Using Git as the single source of truth for declarative infrastructure and appli
 #### 🔒 Security
 - HashiCorp Vault, Trivy, SonarQube, Snyk, Falco
 
+#### 🤖 AI Agents
+- LangGraph, CrewAI, Strands Agents, ADK, MCP, Langfuse, LiteLLM, kagent
+
 #### 📋 Project Management
 - Jira, Azure Boards, Trello, Asana, Monday.com
 
@@ -497,15 +572,15 @@ Using Git as the single source of truth for declarative infrastructure and appli
 
 ### Essential Reading:
 
-1. **[The DevOps Handbook](https://amzn.to/3IJPv0h)**
+1. **[The DevOps Handbook](https://www.amazon.com/dp/1942788002)**
    - Authors: Gene Kim, Patrick Debois, John Willis, Jez Humble
    - Perfect for understanding DevOps principles and practices
 
-2. **[The Phoenix Project](https://amzn.to/3Z6VSQG)**
+2. **[The Phoenix Project](https://www.amazon.com/dp/0988262592)**
    - Authors: Gene Kim, Kevin Behr, George Spafford
    - A novel about IT, DevOps, and helping your business win
 
-3. **[Accelerate](https://amzn.to/3XRShoA)**
+3. **[Accelerate](https://www.amazon.com/dp/1942788339)**
    - Authors: Nicole Forsgren, Jez Humble, Gene Kim
    - Science-backed insights on software delivery performance
 
@@ -513,17 +588,27 @@ Using Git as the single source of truth for declarative infrastructure and appli
    - Authors: Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy
    - How Google runs production systems (FREE online)
 
-5. **[Continuous Delivery](https://amzn.to/3XRShoA)**
+5. **[Continuous Delivery](https://continuousdelivery.com/)**
    - Authors: Jez Humble, David Farley
    - Reliable software releases through automation
 
-6. **[Team Topologies](https://amzn.to/3Zb83fl)**
+6. **[Team Topologies](https://www.amazon.com/dp/1942788819)**
    - Authors: Matthew Skelton, Manuel Pais
    - Organizing teams for fast flow
 
-7. **[Fundamentals of DevOps and Software Delivery](https://amzn.to/4neoJPh)**
+7. **[Fundamentals of DevOps and Software Delivery](https://www.amazon.com/dp/1098174593)**
    - Author: Yevgeniy Brikman
    - Comprehensive hands-on guide with practical examples
+
+---
+
+## Practice & Interview Resources
+
+- [Getting Started](resources/getting-started.md)
+- [Project Ideas](resources/project-ideas.md)
+- [Interview Prep](resources/interview-prep.md)
+- [Certifications](resources/certifications.md)
+- [Cheat Sheets](resources/cheat-sheets/README.md)
 
 ---
 
@@ -545,10 +630,16 @@ This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENS
 
 ---
 
+## Author
+
+**Kiran Anugurthi** - creator and maintainer of this roadmap. [Follow me on GitHub](https://github.com/anugurthi).
+
+---
+
 **⭐ If you find this roadmap helpful, please give it a star!**
 
 **📧 Questions or suggestions? Open an issue!**
 
 ---
 
-*Last Updated: November 2025*
+*Last Updated: December 2026*
