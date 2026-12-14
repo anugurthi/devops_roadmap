@@ -6,42 +6,42 @@ A beginner-friendly guide to starting your DevOps journey.
 
 If you're completely new to DevOps, follow this path:
 
-### Week 1-2: Foundation
-1. **Learn Git basics** (2-3 days)
-   - Create a GitHub account
-   - Complete the [Learn Git Branching](https://learngitbranching.js.org/) interactive tutorial
-   - Create your first repository
+This follows the order of the [main roadmap](../README.md#the-roadmap). Timings are a guide, so move at your own pace.
 
-2. **Choose a programming language** (1 week)
-   - Recommended: Python for beginners
-   - Complete at least 5 chapters of [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
-
-3. **Linux fundamentals** (3-4 days)
+### Week 1-4: Foundations
+1. **Linux and shell scripting**
    - Install Ubuntu in VirtualBox or use WSL2 (Windows)
    - Practice 20 essential commands daily
+2. **Networking basics**: IP addresses, DNS, HTTP, SSH
+3. **Git basics**
+   - Create a GitHub account
+   - Complete the [Learn Git Branching](https://learngitbranching.js.org/) interactive tutorial
+4. **Python basics**
+   - Complete at least 5 chapters of [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
 
-### Week 3-4: Build Your First Project
+### Week 5-6: Build Your First Project
 Create a simple web application:
 - Use Python/Flask or Node.js
 - Track it with Git
 - Deploy it on a Linux server
 
-### Week 5-8: Containers
-1. Learn Docker (2 weeks)
-2. Containerize your web app
-3. Learn Docker Compose
-4. Run multi-container applications
+### Week 7-10: Containers
+1. Learn Docker and containerize your web app
+2. Run multiple containers with Docker Compose
+3. Learn Kubernetes basics
 
-### Week 9-12: CI/CD
-1. Set up GitHub Actions
-2. Create automated tests
-3. Deploy automatically on push
-
-### Month 4-6: Advanced Topics
-- Kubernetes basics
+### Month 3-5: Cloud & Delivery
+- One cloud provider (AWS, Azure or GCP)
 - Infrastructure as Code (Terraform)
-- Cloud provider (AWS/Azure)
+- CI/CD (GitHub Actions)
+
+### Month 6: Operate & Secure
 - Monitoring (Prometheus/Grafana)
+- Image and secret scanning in your pipeline
+
+### Then: AI Agents (about 10-15 days)
+- Build a small agent, deploy it, trace it and limit what it can do
+- See [Phase 5 of the roadmap](../README.md#phase-5-ai-agents)
 
 ## 🛠️ Essential Tools Setup
 
@@ -87,16 +87,13 @@ sudo apt-get install git
 
 ## 📚 Your First Month Checklist
 
-- [ ] Set up Git and create a GitHub account
 - [ ] Install Linux (Ubuntu) in VM or WSL
 - [ ] Learn 20 essential Linux commands
 - [ ] Write your first shell script
-- [ ] Learn basic Python or Go
-- [ ] Create and push a project to GitHub
-- [ ] Install and use Docker
-- [ ] Deploy a containerized application
-- [ ] Set up a simple CI/CD pipeline
 - [ ] Learn basic networking concepts
+- [ ] Set up Git and create a GitHub account
+- [ ] Learn basic Python
+- [ ] Create and push a project to GitHub
 
 ## 🎓 Free Learning Platforms
 
