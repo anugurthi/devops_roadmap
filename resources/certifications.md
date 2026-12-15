@@ -27,7 +27,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **1. AWS Certified Cloud Practitioner (Foundational)**
 - **Level**: Beginner
-- **Cost**: $100 USD
 - **Duration**: 90 minutes, 65 questions
 - **Validity**: 3 years
 - **Prerequisites**: None
@@ -40,7 +39,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **2. AWS Certified Solutions Architect - Associate**
 - **Level**: Associate
-- **Cost**: $150 USD
 - **Duration**: 130 minutes, 65 questions
 - **Validity**: 3 years
 - **Prerequisites**: Recommended 1 year AWS experience
@@ -52,7 +50,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **3. AWS Certified DevOps Engineer - Professional**
 - **Level**: Professional
-- **Cost**: $300 USD
 - **Duration**: 180 minutes, 75 questions
 - **Validity**: 3 years
 - **Prerequisites**: Recommended Associate certification
@@ -64,7 +61,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **1. Microsoft Azure Fundamentals (AZ-900)**
 - **Level**: Beginner
-- **Cost**: $99 USD
 - **Duration**: 60 minutes, 40-60 questions
 - **Validity**: No expiration
 - **Prerequisites**: None
@@ -76,7 +72,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **2. Microsoft Azure Administrator (AZ-104)**
 - **Level**: Associate
-- **Cost**: $165 USD
 - **Duration**: 120 minutes
 - **Validity**: Annual renewal
 - **Prerequisites**: None (but AZ-900 recommended)
@@ -84,11 +79,12 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **3. Microsoft Azure DevOps Engineer Expert (AZ-400)**
 - **Level**: Expert
-- **Cost**: $165 USD
 - **Duration**: 150 minutes
 - **Validity**: Annual renewal
 - **Prerequisites**: AZ-104 or AZ-204
 - **Focus**: DevOps strategies, CI/CD, security, compliance
+
+> ⚠️ **AZ-400 retires on February 1, 2027.** Check the [certification page](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/) for the newer Agentic DevOps Engineer Expert certification before you start studying.
 
 ---
 
@@ -96,7 +92,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **1. Google Cloud Digital Leader**
 - **Level**: Foundational
-- **Cost**: $99 USD
 - **Duration**: 90 minutes
 - **Validity**: 3 years
 - **Prerequisites**: None
@@ -104,14 +99,13 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **2. Google Cloud Associate Cloud Engineer**
 - **Level**: Associate
-- **Cost**: $125 USD
 - **Duration**: 120 minutes
 - **Validity**: 3 years
 - **Prerequisites**: 6+ months hands-on experience recommended
 - **Focus**: Deploy applications, monitor operations, manage solutions
 
 **Study Resources**:
-- [Google Cloud Skills Boost](https://www.cloudskillsboost.google/)
+- [Google Cloud Skills Boost](https://www.skills.google/)
 - [freeCodeCamp Course](https://www.youtube.com/watch?v=jpno8FSqpc8)
 
 ---
@@ -121,9 +115,8 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **1. Certified Kubernetes Administrator (CKA)**
 - **Provider**: Cloud Native Computing Foundation (CNCF)
 - **Level**: Intermediate
-- **Cost**: $395 USD (includes 1 retake)
 - **Duration**: 2 hours, performance-based
-- **Validity**: 3 years
+- **Validity**: 2 years
 - **Prerequisites**: Basic K8s knowledge recommended
 - **Focus**: Cluster administration, troubleshooting
 
@@ -135,15 +128,13 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **2. Certified Kubernetes Application Developer (CKAD)**
 - **Provider**: CNCF
 - **Level**: Intermediate
-- **Cost**: $395 USD (includes 1 retake)
 - **Duration**: 2 hours, performance-based
-- **Validity**: 3 years
+- **Validity**: 2 years
 - **Focus**: Design, build, deploy applications on K8s
 
 **3. Certified Kubernetes Security Specialist (CKS)**
 - **Provider**: CNCF
 - **Level**: Advanced
-- **Cost**: $395 USD (includes 1 retake)
 - **Duration**: 2 hours, performance-based
 - **Validity**: 2 years
 - **Prerequisites**: CKA certification
@@ -157,7 +148,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **LPIC-1: Linux Administrator**
 - **Level**: Junior
-- **Cost**: $200 USD per exam (2 exams required)
 - **Duration**: 90 minutes each
 - **Validity**: 5 years
 - **Focus**: Linux administration basics
@@ -165,7 +155,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **2. Red Hat Certified System Administrator (RHCSA)**
 - **Provider**: Red Hat
 - **Level**: Associate
-- **Cost**: $400 USD
 - **Duration**: 3 hours, performance-based
 - **Validity**: 3 years
 - **Focus**: Core system administration tasks
@@ -173,7 +162,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **3. Red Hat Certified Engineer (RHCE)**
 - **Provider**: Red Hat
 - **Level**: Professional
-- **Cost**: $400 USD
 - **Duration**: 4 hours, performance-based
 - **Prerequisites**: RHCSA
 - **Focus**: Advanced system administration, automation
@@ -185,14 +173,13 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **1. HashiCorp Certified: Terraform Associate**
 - **Provider**: HashiCorp
 - **Level**: Associate
-- **Cost**: $70.50 USD
 - **Duration**: 60 minutes, 57 questions
 - **Validity**: 2 years
 - **Prerequisites**: Basic Terraform experience
 - **Focus**: IaC concepts, Terraform workflows
 
 **Study Resources**:
-- [Official HashiCorp Study Guide](https://developer.hashicorp.com/terraform/tutorials/certification-003)
+- [Official HashiCorp Study Guide](https://developer.hashicorp.com/terraform/tutorials/certification-004)
 - [freeCodeCamp Course](https://www.youtube.com/watch?v=SPcwo0Gq9T8)
 
 ---
@@ -202,7 +189,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **1. Jenkins Engineer Certification**
 - **Provider**: CloudBees
 - **Levels**: Certified Jenkins Engineer (CJE)
-- **Cost**: $300 USD
 - **Duration**: 90 minutes
 - **Validity**: 2 years
 - **Focus**: Jenkins usage, pipelines, plugins
@@ -220,7 +206,6 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **Docker Certified Associate (DCA)**
 - **Provider**: Mirantis (formerly Docker)
 - **Level**: Associate
-- **Cost**: $195 USD (exam) + $95 (retake)
 - **Duration**: 90 minutes, 55 questions
 - **Validity**: 2 years
 - **Focus**: Docker Enterprise, orchestration, security
@@ -232,13 +217,11 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 **1. DevOps Institute Certifications**
 
 **DevOps Foundation (DOI)**
-- **Cost**: Varies by training provider
 - **Duration**: 60 minutes, 40 questions
 - **Focus**: DevOps principles, practices, terminology
 
 **2. Certified Agile Practitioner (PMI-ACP)**
 - **Provider**: Project Management Institute
-- **Cost**: $435 USD (members), $495 (non-members)
 - **Duration**: 3 hours, 120 questions
 - **Prerequisites**: 2000+ hours Agile project experience
 - **Focus**: Agile methodologies, Scrum, Kanban
@@ -259,22 +242,22 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 4. Optional: Docker Certified Associate
 
 ### Advanced (3+ years)
-1. Cloud: AWS DevOps Engineer Professional OR Azure DevOps Expert
+1. Cloud: AWS DevOps Engineer Professional OR Microsoft Agentic DevOps Engineer Expert
 2. Security: CKS
 3. Specialized: RHCE, advanced cloud certifications
 
 ---
 
-## 💰 Cost-Benefit Analysis
+## ⭐ Which Certifications to Prioritize
 
-### High ROI Certifications (Worth the Investment):
+### Most Valuable:
 ✅ AWS Solutions Architect Associate
 ✅ CKA (Certified Kubernetes Administrator)
-✅ Azure DevOps Engineer Expert
+✅ AWS DevOps Engineer Professional
 ✅ Terraform Associate
 
 ### Good for Resume:
-✅ AWS Cloud Practitioner (cheap, quick)
+✅ AWS Cloud Practitioner (quick)
 ✅ CKAD
 ✅ Any cloud fundamentals cert
 
@@ -336,7 +319,7 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 **For AI & Data Focus:**
 - **AWS Certified AI Practitioner**: Foundational AI/ML concepts on AWS.
-- **Microsoft Azure AI Fundamentals (AI-900)**: AI workloads and considerations on Azure.
+- **[Microsoft Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)**: Replaces AI-900, which retired in June 2026.
 - **Google Cloud Professional Machine Learning Engineer**: Designing and building ML models.
 
 ---
@@ -345,7 +328,7 @@ A comprehensive guide to popular DevOps certifications that can boost your caree
 
 Most certifications require renewal:
 - **AWS/Azure/GCP**: 3 years (AWS), annual (Azure), 3 years (GCP)
-- **Kubernetes**: 2-3 years depending on cert
+- **Kubernetes**: 2 years
 - **Terraform**: 2 years
 
 **Renewal Methods**:
