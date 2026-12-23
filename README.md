@@ -346,6 +346,10 @@ grep, sed, awk, cut
 - [Get Started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
 - [GitLab CI/CD Tutorials](https://docs.gitlab.com/ee/tutorials/)
 
+#### 🔷 Azure Pipelines
+- [Deployment jobs in YAML - Microsoft Learn](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/deployment-jobs?view=azure-devops)
+- [Read deployment history in PowerShell 7 - offline exercise](https://github.com/binair-io/worre-packages/blob/main/stage-history.md). Run 104 deployed the API but failed on the website. Find the last successful run for each job and explain what you still need to check before saying which version is live.
+
 #### 🔨 Jenkins
 - [Jenkins - Zero to Hero - Udemy](https://www.udemy.com/course/jenkins-from-zero-to-hero)
 
