@@ -211,6 +211,7 @@ grep, sed, awk, cut
 - [Docker Crash Course](https://www.youtube.com/watch?v=pg19Z8LL06w)
 - [Docker Compose Tutorial - TechWorld with Nana](https://www.youtube.com/watch?v=SXwC9fSwct8)
 - [What are Containers? - Google Cloud](https://cloud.google.com/learn/what-are-containers)
+- [Optimize Your Dockerfile for 5x Faster Builds - Depot](https://depot.dev/blog/optimize-your-dockerfile-for-5x-faster-builds)
 
 **Premium Course:**
 - [Docker Mastery - Udemy](https://www.udemy.com/course/docker-mastery/)
