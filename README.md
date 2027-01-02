@@ -73,6 +73,7 @@ DevOps is a culture and set of practices that brings together software developme
 - [Shell Scripting Tutorial](https://www.shellscript.sh/)
 - [Ubuntu Getting Started Guide](https://itsfoss.com/getting-started-with-ubuntu/)
 - [Bash Reference Manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)
+- [First Login: Linux basics in a simulated Ubuntu terminal](https://oncallready.dev/learn/first-login/)
 
 **Essential Commands to Master:**
 ```bash
